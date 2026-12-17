@@ -34,8 +34,12 @@ True
 9
 ```
 ## Result
-Hence the results print are:.
-a=False.
-b=True.
-c=2.
-d=9.
+Hence the printed results are:
+
+a=False
+
+b=True
+
+c=2
+
+d=9
